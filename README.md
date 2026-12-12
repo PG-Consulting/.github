@@ -1,7 +1,7 @@
 # PG-Consulting/.github
 
-Arquivos padrão da organização. Repositórios sem template próprio herdam
-`pull_request_template.md` daqui.
+Arquivos padrão da organização.
 
-Fonte do template: `adapters/github/pull_request_template.md` no repositório
-`pg-tooling`; mude lá primeiro (os testes validam o bloco) e copie para cá.
+Não há template de PR da organização: o bloco "Impacto no vault" saiu dos PRs em
+2026-12-12 (ADR-0013 do pg_vault). Aprendizado não óbvio vai direto para uma nota do
+vault; o resto fica no próprio PR.
